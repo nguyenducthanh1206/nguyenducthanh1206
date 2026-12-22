@@ -31,8 +31,6 @@ I'm **Nguyễn Đức Thành**, an IT student at **Ho Chi Minh City University o
 
 ## 📊 GitHub activity
 
-![3D contribution](./profile-3d-contrib/profile-night-view.svg)
-
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=nguyenducthanh1206&show_icons=true&hide_border=true&bg_color=00000000&title_color=179fa3&icon_color=6a5acd&text_color=179fa3&cache_seconds=86400" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenducthanh1206&layout=compact&hide_border=true&bg_color=00000000&title_color=179fa3&text_color=179fa3&hide=CSS,HTML&langs_count=8&custom_title=Top%20ng%C3%B4n%20ng%E1%BB%AF%20%C4%91%C6%B0%E1%BB%A3c%20d%C3%B9ng" alt="Top languages"/>
