@@ -1,54 +1,58 @@
-<h2 align="center">Hi there! 👋</h2>
-
-
-
-## About me:
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 📫 How to reach me:
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:179fa3,100:6a5acd&height=200&section=header&text=Nguy%E1%BB%85n%20%C4%90%E1%BB%A9c%20Th%C3%A0nh&fontSize=45&fontColor=ffffff&fontAlignY=35" alt="Nguyễn Đức Thành"/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/thành-nguyễn-202001329/" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/>
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=100030611265198" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/facebook-new.png">
-  </a> 
-  <a href="https://www.youtube.com/@nguyenducthanh1206" target="_blank">
-    <img src="https://img.icons8.com/fluent/48/000000/youtube-play.png"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=179FA3&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B;IT+student+at+HCMUE;Game+Development" alt="Typing animation"/>
 </p>
 
-## Skills: 
-<div align="center">
-hi
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nguyenducthanh1206&label=Profile+views&color=179fa3&style=flat" alt="Profile views"/>
+  <a href="https://github.com/nguyenducthanh1206?tab=followers"><img src="https://img.shields.io/github/followers/nguyenducthanh1206?label=Followers&style=flat&color=6a5acd" alt="Followers"/></a>
+</p>
 
-## Activities:
+## 🙋 About me
 
-<table style="width:100%;">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenducthanh1206&bg_color=FFFFFF00&text_color=179fa3&layout=compact&hide=CSS&langs_count=10&custom_title=Top%20ngôn%20ngữ%20được%20dùng" alt="tiennhm" width="100%"/>
-      <img src="https://github-readme-stats.vercel.app/api?username=nguyenducthanh1206&show_icons=true&hide=contribs,prs&cache_seconds=86400&theme=graywhite" width="100%"/>
-    </td>
-    <td>     
-        <img src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif" width="90%" align="center">
-    </td>
-  </tr>
-</table>
+<img align="right" width="320" src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif" alt="Coding animation"/>
 
-# Certificates:
+I'm **Nguyễn Đức Thành**, an IT student at **Ho Chi Minh City University of Education**. My goal for the future is to pursue a career in **game development**.
 
+<br clear="right"/>
+
+## 🛠️ Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,cs,py,unity,unreal,git,github" alt="C++, C#, Python, Unity, Unreal Engine, Git, GitHub"/>
+</p>
+
+## 🚀 Projects
+
+| Project | Description | Status |
+|---|---|---|
+| [Portfolio](https://github.com/nguyenducthanh1206/Portfolio) | My personal portfolio, where I will showcase my game projects | 🚧 In progress |
+
+## 📊 GitHub activity
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nguyenducthanh1206&show_icons=true&hide_border=true&bg_color=00000000&title_color=179fa3&icon_color=6a5acd&text_color=179fa3&cache_seconds=86400" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nguyenducthanh1206&layout=compact&hide_border=true&bg_color=00000000&title_color=179fa3&text_color=179fa3&hide=CSS,HTML&langs_count=8&custom_title=Top%20ng%C3%B4n%20ng%E1%BB%AF%20%C4%91%C6%B0%E1%BB%A3c%20d%C3%B9ng" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nguyenducthanh1206&hide_border=true&background=00000000&ring=179FA3&fire=6A5ACD&currStreakLabel=179FA3&sideLabels=179FA3&currStreakNum=179FA3&sideNums=179FA3&dates=888888" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nguyenducthanh1206/nguyenducthanh1206/output/snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/nguyenducthanh1206/nguyenducthanh1206/output/snake.svg" alt="Contribution snake"/>
+  </picture>
+</p>
+
+## 📫 How to reach me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/thành-nguyễn-202001329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="https://www.facebook.com/profile.php?id=100030611265198"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <a href="https://www.youtube.com/@nguyenducthanh1206"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:179fa3,100:6a5acd&height=100&section=footer" alt=""/>
