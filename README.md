@@ -20,7 +20,7 @@ I'm **Nguyễn Đức Thành**, an IT student at **Ho Chi Minh City University o
 ## 🛠️ Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,py,unity,unreal,git,github" alt="C++, C#, Python, Unity, Unreal Engine, Git, GitHub"/>
+  <img src="https://skillicons.dev/icons?i=cpp,cs,py,lua,unity,unreal,robloxstudio,postgres,mongodb,git,github" alt="C++, C#, Python, Lua, Unity, Unreal Engine, Roblox Studio, PostgreSQL, MongoDB, Git, GitHub"/>
 </p>
 
 ## 🚀 Projects
@@ -53,6 +53,8 @@ I'm **Nguyễn Đức Thành**, an IT student at **Ho Chi Minh City University o
   <a href="https://www.linkedin.com/in/thành-nguyễn-202001329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="https://www.facebook.com/profile.php?id=100030611265198"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
   <a href="https://www.youtube.com/@nguyenducthanh1206"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.instagram.com/12thang6__/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="mailto:nguyenducthanh12062006@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:179fa3,100:6a5acd&height=100&section=footer" alt=""/>
